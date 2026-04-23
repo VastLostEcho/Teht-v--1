@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UtF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Asiakaspalaute Lomake</title>
+<style>
+body {
+font-family: Calibri, sans-serif;
+background-color: #72b7f4;
+}
+h2 {
+color: #232729;
+text-align: center; /* Center align the title */
+}
+form {
+background-color: #bfddf7;
+max-width: 500px;
+margin: 0 auto;
+padding: 30px;
+border-radius: 5px;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+label {
+display: block;
+margin-bottom: 10px;
+color: #333333;
+}
+input[type="text"],
+input[type="datel"],
+input[type="tel"],
+input[type="aika"],
+input[type="price"],
+input[type="mail"],
+input[type="gender"] {
+width: 100%;
+padding: 10px;
+border: 1px solid #cccccc;
+border-radius: 4px;
+box-sizing: border-box;
+margin-bottom: 15px;
+background-color: #ffffff; /* Set background color to white */
+}
+select {
+width: 100%;
+padding: 10px;
+border: 1px solid #cccccc;
+border-radius: 4px;
+box-sizing: border-box;
+margin-bottom: 15px;
+}
+input[type="submit"] {
+background-color: #F59C1D;
+color: #ffffff;
+border: none;
+padding: 12px 24px;
+border-radius: 4px;
+cursor: pointer;
+}
+input[type="submit"]:hover {
+background-color: #FF9305;
+}
+</style>
+</head>
+<body>
+<h2>Asiakaspalaute</h2>
+<form action="/apply" method="POST">
+<label for="text">oliko ruokalista hyvä?</label>
+<input type="text" id="text" name="text" required>
+<label for="text">miten voisimme parantaa?</label>
+<input type="text" id="text" name="text" required>
+<label for="date">Milloin kävit ravintolassamme?</label>
+<input type="date" id="päivämäärä" name="päivämäärä" required> 
+<label for="price">ovatko hinnat sopivia?</label>
+<select id="price" name="price" required>
+<option value="Kyllä on">Kyllä on</option>
+<option value="Ei ole">Ei ole</option>
+<label for="gender">Sukupuoli</label>
+</select>
+<label for="aika">Kuinka kauan ruokaa joutui odottamaan?</label>
+<input type="aika" id="aika" name="aika" required>
+<label for="text">Palautetta ruoan mausta</text>
+<input type="text" id="text" name="text" required>
+<label for="gender">sukupuoli</label>
+<select id="gender" name="gender" required>
+<option value="Mies">Mies</option>
+<option value="Nainen">Nainen</option>
+<option value="En halua kertoa">En halua kertoa</option>
+</select>
+<input type="submit" value="Lähetä lomake">
+</form>
+</body>
+</html>
